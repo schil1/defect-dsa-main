@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo — DefectDSA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=8">
+<link rel="stylesheet" href="css/demo.css?v=1">
+</head>
+<body>
+
+<div class="navbar-wrap">
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo"><img src="img/logo.svg" alt="" class="nav-logo-mark" width="32" height="32" />DefectDSA</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="features.html">Fitur</a></li>
+      <li><a href="research-choose.html">Riset</a></li>
+      <li><a href="dokumentasi.html">Dokumentasi</a></li>
+      <li><a href="about.html">Tentang Kami</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <a href="research-choose.html" class="btn btn-primary nav-cta">Start Analysis</a>
+  </nav>
+</div>
+
+<main class="demo-wrap">
+  <div class="demo-head">
+    <h1>Demo DefectDSA</h1>
+    <p>Tonton cara kerja DefectDSA, mulai dari mengunggah data sapi, membaca hasil analisis, sampai mendapat saran untuk peternak.</p>
+  </div>
+
+  <div class="demo-frame" id="demoFrame">
+    <video id="demoVideo" controls playsinline preload="metadata">
+      <source src="video/demo.mp4" type="video/mp4" />
+    </video>
+    <div class="demo-missing">Video demo belum tersedia. Silakan coba lagi nanti.</div>
+  </div>
+
+  <div class="demo-actions">
+    <a href="research-choose.html" class="btn btn-primary">Coba Sekarang</a>
+    <a href="index.html" class="btn btn-secondary">Kembali ke Beranda</a>
+  </div>
+</main>
+
+<script>
+  (function () {
+    var v = document.getElementById("demoVideo");
+    var s = v.querySelector("source");
+    function miss() { document.getElementById("demoFrame").classList.add("is-missing"); }
+    s.addEventListener("error", miss);
+    v.addEventListener("error", miss);
+  })();
+</script>
+</body>
+</html>
